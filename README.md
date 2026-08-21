@@ -29,7 +29,6 @@ assets/img/galeria/ → aquí van las fotos reales (vacío por ahora)
 
 | Dato | Dónde |
 |---|---|
-| **Horario completo** (solo se sabe que cierra 6:00 PM) | `js/main.js` → variable `HORARIO` (y el schema en `index.html`) |
 | **Fotos reales** (50+ en el perfil de Google) | `assets/img/galeria/` + instrucciones en la sección Galería de `index.html` |
 | **URL del perfil de Google Maps** (botón "Ver todas las reseñas") | `index.html`, sección Reseñas (`href="#"`) |
 | **Redes sociales** (o eliminarlas si no existen) | `index.html`, footer |

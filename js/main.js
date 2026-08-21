@@ -1,19 +1,13 @@
 /* Llantera Vázquez — interacciones mínimas (sin dependencias) */
 
-/* ==========================================================================
-   HORARIO — TODO: COMPLETAR CON EL HORARIO REAL DEL NEGOCIO.
-   Solo se sabe con certeza que CIERRA A LAS 6:00 PM.
-   Reemplaza cada null con el texto real, ej. "9:00 AM – 6:00 PM"
-   o "Cerrado" para días que no abren. NO inventes horarios.
-   ========================================================================== */
 const HORARIO = {
-  "Lunes": null,      // TODO
-  "Martes": null,     // TODO
-  "Miércoles": null,  // TODO
-  "Jueves": null,     // TODO
-  "Viernes": null,    // TODO
-  "Sábado": null,     // TODO
-  "Domingo": null,    // TODO
+  "Lunes": "8:30 AM – 6:00 PM",
+  "Martes": "8:30 AM – 6:00 PM",
+  "Miércoles": "8:30 AM – 6:00 PM",
+  "Jueves": "8:30 AM – 6:00 PM",
+  "Viernes": "8:30 AM – 6:00 PM",
+  "Sábado": "8:30 AM – 4:00 PM",
+  "Domingo": "Cerrado",
 };
 
 // Renderiza el horario; los días sin dato muestran "Consultar por teléfono"
